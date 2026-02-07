@@ -1,0 +1,23 @@
+
+
+```bash
+cat > /opt/docker/dozzle/docker-compose.yml << 'EOF'
+networks:
+  proxy:
+    external: true
+
+services:
+  dozzle:
+    image: amir20/dozzle:latest
+    container_name: dozzle
+    restart: unless-stopped
+    ports:
+      - "8081:8080"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    networks:
+      - proxy
+EOF
+
+cd /opt/docker/dozzle && docker compose up -d
+```

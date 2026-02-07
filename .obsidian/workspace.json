@@ -1,0 +1,276 @@
+{
+  "main": {
+    "id": "7f21a79289c25bfb",
+    "type": "split",
+    "children": [
+      {
+        "id": "f94dcb8fbae65dd4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e6af05edc6ddf6cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_DevOps/Docker Basics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Docker Basics"
+            }
+          },
+          {
+            "id": "52d9bf9b6648c019",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_DevOps/02-portainer/Portainer CE.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Portainer CE"
+            }
+          },
+          {
+            "id": "48783a71b260db02",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "60_Tools/Beszel/Beszel (monitoring).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Beszel (monitoring)"
+            }
+          },
+          {
+            "id": "78e35c83e1ebdde3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "60_Tools/Mautic/docker-compose.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "docker-compose"
+            }
+          },
+          {
+            "id": "b4e9423a4ce0112e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "60_Tools/Dozzle/Setup.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Setup"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ee29af0e05bc232e",
+    "type": "split",
+    "children": [
+      {
+        "id": "412bea8573f984f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "99d0bf0b604d10aa",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a85a99e4e9919624",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "66e24c38d8d87d59",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0491f51b3a7523d3",
+    "type": "split",
+    "children": [
+      {
+        "id": "74b9f10266238676",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "12541d497f87dd10",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "7bc5ba8a545149c0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e95060015d2a5be0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6c12e1e818e8a1d1",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "1a720b87a17a87e9",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "b4e9423a4ce0112e",
+  "lastOpenFiles": [
+    "60_Tools/Beszel/Setup.md",
+    "60_Tools/Dozzle/Setup.md",
+    "60_Tools/Beszel/Beszel (monitoring).md",
+    "60_Tools/Dozzle/Dozzle (logs).md",
+    "60_Tools/Beszel/Pasted image 20260207165255.png",
+    "60_Tools/Dozzle",
+    "90_Daily/Current Mautic Files.md",
+    "60_Tools/Mautic/docker-compose.md",
+    "90_Daily/Screenshot 2026-02-07 161701.png",
+    "60_Tools/Beszel",
+    "Untitled.md",
+    "Untitled 1.md",
+    "60_Tools/Mautic/dockerfile.md",
+    "10_DevOps/03-homarr/Homarr.md",
+    "10_DevOps/01-caddy/Caddy Setup.md",
+    "10_DevOps/02-portainer/Portainer CE.md",
+    "10_DevOps/Docker Basics.md",
+    "10_DevOps/03-homarr",
+    "10_DevOps/Reverse Proxy.md",
+    "10_DevOps/00-server/Normal VPS Setup.md",
+    "00_Dashboard/Home.md",
+    "60_Tools/Mautic/env.md",
+    "60_Tools/Mautic/sns-bounces.md",
+    "60_Tools/Mautic/ses-plugin.md",
+    "60_Tools/Mautic",
+    "Untitled",
+    "10_DevOps/02-portainer",
+    "10_DevOps/01-caddy",
+    "Untitled 1",
+    "10_DevOps/00-server",
+    "10_DevOps/VPS Setup.md",
+    "60_Tools",
+    "Home.md"
+  ]
+}
